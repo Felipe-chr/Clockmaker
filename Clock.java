@@ -1,4 +1,4 @@
-public sealed abstract class Clock permits BrClock {
+public sealed abstract class Clock permits BrClock, UsaClock {
     protected int hour;
     protected int minute;
     protected int second;
